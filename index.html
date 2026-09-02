@@ -287,7 +287,7 @@ input::placeholder { color: #5f7886; }
 
 @media (max-width: 700px) {
   .site-header { width: min(calc(100% - 24px), var(--max)); min-height: 60px; margin-top: 12px; padding: 7px 9px 7px 10px; top: 8px; gap: 12px; }
-  .header-actions .button { display: none; }
+  .header-actions .button { display: none; }\n  .header-actions .academy-link { display: inline-flex; min-height: 38px; padding: 0 12px; }
   .section, .trust-strip, .site-footer { width: min(calc(100% - 28px), var(--max)); }
   .section { padding: 72px 0; }
   .hero { min-height: auto; padding-top: 48px; }
@@ -383,7 +383,7 @@ input::placeholder { color: #5f7886; }
     </nav>
 
     <div class="header-actions">
-      <button class="lang-switch" type="button" id="langSwitch" aria-label="Switch language">EN</button>
+      <a class="button button-sm button-ghost academy-link" href="https://academy.carenetai.health" data-i18n="navAcademy">Academy</a>\n      <button class="lang-switch" type="button" id="langSwitch" aria-label="Switch language">EN</button>
       <a class="button button-sm button-primary" href="#demo" data-i18n="navDemo">Agenda una demo</a>
     </div>
   </header>
@@ -731,7 +731,7 @@ input::placeholder { color: #5f7886; }
     </div>
     <p>Powered by <a href="https://maxiacliniq.tiiny.site" target="_blank" rel="noopener">Maxia</a> &amp; <a href="https://www.bieni.net" target="_blank" rel="noopener">Bieni</a></p>
     <div class="footer-links">
-      <a href="#top" data-i18n="footerTop">Volver arriba</a>
+      <a href="https://academy.carenetai.health" data-i18n="navAcademy">Academy</a>\n      <a href="#top" data-i18n="footerTop">Volver arriba</a>
       <a href="mailto:info@carenetai.health">info@carenetai.health</a>
     </div>
   </footer>
@@ -741,7 +741,7 @@ const FORM_ENDPOINT = "https://formsubmit.co/ajax/info@carenetai.health";
 
 const copy = {
   es: {
-    navHow: "Cómo funciona", navFor: "Para tu práctica", navPrinciples: "Principios", navDemo: "Agenda una demo",
+    navHow: "Cómo funciona", navFor: "Para tu práctica", navPrinciples: "Principios", navAcademy: "Academy", navDemo: "Agenda una demo",
     heroEyebrow: "IA longitudinal centrada en la persona",
     heroTitle: "El cuidado no empieza en la consulta.",
     heroLede: "CareNet AI ayuda a tus pacientes a mantenerse conectados con su salud entre visitas, creando continuidad, contexto longitudinal y una relación que fortalece su participación en el cuidado.",
@@ -791,7 +791,7 @@ const copy = {
     formError: "No pudimos enviar tu solicitud. Inténtalo de nuevo o escríbenos a info@carenetai.health."
   },
   en: {
-    navHow: "How it works", navFor: "For your practice", navPrinciples: "Principles", navDemo: "Book a demo",
+    navHow: "How it works", navFor: "For your practice", navPrinciples: "Principles", navAcademy: "Academy", navDemo: "Book a demo",
     heroEyebrow: "Longitudinal AI centered on the person",
     heroTitle: "Care doesn't start in the consultation.",
     heroLede: "CareNet AI helps your patients stay connected to their health between visits—building continuity, longitudinal context, and a relationship that supports active participation in care.",
