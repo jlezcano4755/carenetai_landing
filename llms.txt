@@ -1,0 +1,11 @@
+# CareNet AI
+
+> Plataforma de Maxia Latam para la continuidad del cuidado.
+
+- [CareNet AI](https://carenetai.health/)
+- [Investigación y desarrollo](https://carenetai.health/investigacion/)
+- [Bia en Bieni](https://carenetai.health/investigacion/bia/)
+- [φAtlas](https://carenetai.health/investigacion/atlas/)
+- [Publicaciones y estudios](https://carenetai.health/investigacion/estudios/)
+- [Equipo y contribuciones](https://carenetai.health/investigacion/equipo/)
+- [Continuidad mamaria](https://press.carenetai.health/cdm/)

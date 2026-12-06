@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://carenetai.health/</loc></url>
+  <url><loc>https://carenetai.health/investigacion/</loc></url>
+  <url><loc>https://carenetai.health/investigacion/bia/</loc></url>
+  <url><loc>https://carenetai.health/investigacion/atlas/</loc></url>
+  <url><loc>https://carenetai.health/investigacion/estudios/</loc></url>
+  <url><loc>https://carenetai.health/investigacion/equipo/</loc></url>
 </urlset>
