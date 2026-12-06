@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://carenetai.health/sitemap.xml
