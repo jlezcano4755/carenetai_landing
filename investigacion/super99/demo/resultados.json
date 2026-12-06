@@ -1,0 +1,712 @@
+{
+  "synthetic": true,
+  "module": "UX-PURCHASE-EVIDENCE/1.1",
+  "examples": [
+    {
+      "id": "completo",
+      "label": "Dos etiquetas completas",
+      "records": [
+        {
+          "id": "grano",
+          "name": "Granos",
+          "mass_g": [
+            400,
+            400
+          ],
+          "basis_g": 100,
+          "n": {
+            "P": [
+              7,
+              7
+            ],
+            "S": [
+              0,
+              0
+            ]
+          },
+          "quote": "Etiqueta ficticia para demostración"
+        },
+        {
+          "id": "legumbre",
+          "name": "Legumbres",
+          "mass_g": [
+            300,
+            300
+          ],
+          "basis_g": 100,
+          "n": {
+            "P": [
+              8,
+              8
+            ],
+            "S": [
+              240,
+              240
+            ]
+          },
+          "quote": "Etiqueta ficticia para demostración"
+        }
+      ],
+      "measures": {
+        "P": {
+          "name": "Proteína",
+          "unit": "g",
+          "axis": "P",
+          "known": [
+            52,
+            52
+          ],
+          "total": [
+            52,
+            52
+          ],
+          "observed": 2,
+          "count": 2,
+          "coverage": 100,
+          "complete": true,
+          "empty": false,
+          "contributors": [
+            {
+              "id": "grano",
+              "name": "Granos",
+              "amount": [
+                28,
+                28
+              ],
+              "label_amount": [
+                7,
+                7
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                400,
+                400
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                400,
+                400
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            },
+            {
+              "id": "legumbre",
+              "name": "Legumbres",
+              "amount": [
+                24,
+                24
+              ],
+              "label_amount": [
+                8,
+                8
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                300,
+                300
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                300,
+                300
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            }
+          ],
+          "pending": [],
+          "display": "52 g",
+          "caption": "100% del peso con datos"
+        },
+        "S": {
+          "name": "Sodio",
+          "unit": "mg",
+          "axis": "S",
+          "known": [
+            720,
+            720
+          ],
+          "total": [
+            720,
+            720
+          ],
+          "observed": 2,
+          "count": 2,
+          "coverage": 100,
+          "complete": true,
+          "empty": false,
+          "contributors": [
+            {
+              "id": "legumbre",
+              "name": "Legumbres",
+              "amount": [
+                720,
+                720
+              ],
+              "label_amount": [
+                240,
+                240
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                300,
+                300
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                300,
+                300
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            },
+            {
+              "id": "grano",
+              "name": "Granos",
+              "amount": [
+                0,
+                0
+              ],
+              "label_amount": [
+                0,
+                0
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                400,
+                400
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                400,
+                400
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            }
+          ],
+          "pending": [],
+          "display": "720 mg",
+          "caption": "100% del peso con datos"
+        }
+      }
+    },
+    {
+      "id": "sin-sodio",
+      "label": "Falta un valor de sodio",
+      "records": [
+        {
+          "id": "grano",
+          "name": "Granos",
+          "mass_g": [
+            400,
+            400
+          ],
+          "basis_g": 100,
+          "n": {
+            "P": [
+              7,
+              7
+            ],
+            "S": [
+              0,
+              0
+            ]
+          },
+          "quote": "Etiqueta ficticia para demostración"
+        },
+        {
+          "id": "legumbre",
+          "name": "Legumbres",
+          "mass_g": [
+            300,
+            300
+          ],
+          "basis_g": 100,
+          "n": {
+            "P": [
+              8,
+              8
+            ],
+            "S": null
+          },
+          "quote": "Etiqueta ficticia para demostración"
+        }
+      ],
+      "measures": {
+        "P": {
+          "name": "Proteína",
+          "unit": "g",
+          "axis": "P",
+          "known": [
+            52,
+            52
+          ],
+          "total": [
+            52,
+            52
+          ],
+          "observed": 2,
+          "count": 2,
+          "coverage": 100,
+          "complete": true,
+          "empty": false,
+          "contributors": [
+            {
+              "id": "grano",
+              "name": "Granos",
+              "amount": [
+                28,
+                28
+              ],
+              "label_amount": [
+                7,
+                7
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                400,
+                400
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                400,
+                400
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            },
+            {
+              "id": "legumbre",
+              "name": "Legumbres",
+              "amount": [
+                24,
+                24
+              ],
+              "label_amount": [
+                8,
+                8
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                300,
+                300
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                300,
+                300
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            }
+          ],
+          "pending": [],
+          "display": "52 g",
+          "caption": "100% del peso con datos"
+        },
+        "S": {
+          "name": "Sodio",
+          "unit": "mg",
+          "axis": "S",
+          "known": [
+            0,
+            0
+          ],
+          "total": [
+            0,
+            null
+          ],
+          "observed": 1,
+          "count": 2,
+          "coverage": 57,
+          "complete": false,
+          "empty": false,
+          "contributors": [
+            {
+              "id": "grano",
+              "name": "Granos",
+              "amount": [
+                0,
+                0
+              ],
+              "label_amount": [
+                0,
+                0
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                400,
+                400
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                400,
+                400
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            }
+          ],
+          "pending": [
+            {
+              "id": "legumbre",
+              "name": "Legumbres",
+              "reason": "La fuente permite una lectura del alimento sin cuantificar este componente."
+            }
+          ],
+          "display": "Ver alimentos",
+          "caption": "57% del peso con datos"
+        }
+      }
+    },
+    {
+      "id": "intervalo",
+      "label": "La etiqueta indica un intervalo",
+      "records": [
+        {
+          "id": "grano",
+          "name": "Granos",
+          "mass_g": [
+            400,
+            400
+          ],
+          "basis_g": 100,
+          "n": {
+            "P": [
+              7,
+              7
+            ],
+            "S": [
+              0,
+              0
+            ]
+          },
+          "quote": "Etiqueta ficticia para demostración"
+        },
+        {
+          "id": "legumbre",
+          "name": "Legumbres",
+          "mass_g": [
+            300,
+            300
+          ],
+          "basis_g": 100,
+          "n": {
+            "P": [
+              8,
+              8
+            ],
+            "S": [
+              200,
+              300
+            ]
+          },
+          "quote": "Etiqueta ficticia para demostración"
+        }
+      ],
+      "measures": {
+        "P": {
+          "name": "Proteína",
+          "unit": "g",
+          "axis": "P",
+          "known": [
+            52,
+            52
+          ],
+          "total": [
+            52,
+            52
+          ],
+          "observed": 2,
+          "count": 2,
+          "coverage": 100,
+          "complete": true,
+          "empty": false,
+          "contributors": [
+            {
+              "id": "grano",
+              "name": "Granos",
+              "amount": [
+                28,
+                28
+              ],
+              "label_amount": [
+                7,
+                7
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                400,
+                400
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                400,
+                400
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            },
+            {
+              "id": "legumbre",
+              "name": "Legumbres",
+              "amount": [
+                24,
+                24
+              ],
+              "label_amount": [
+                8,
+                8
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                300,
+                300
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                300,
+                300
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            }
+          ],
+          "pending": [],
+          "display": "52 g",
+          "caption": "100% del peso con datos"
+        },
+        "S": {
+          "name": "Sodio",
+          "unit": "mg",
+          "axis": "S",
+          "known": [
+            600,
+            900
+          ],
+          "total": [
+            600,
+            900
+          ],
+          "observed": 2,
+          "count": 2,
+          "coverage": 100,
+          "complete": true,
+          "empty": false,
+          "contributors": [
+            {
+              "id": "legumbre",
+              "name": "Legumbres",
+              "amount": [
+                600,
+                900
+              ],
+              "label_amount": [
+                200,
+                300
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                300,
+                300
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                300,
+                300
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            },
+            {
+              "id": "grano",
+              "name": "Granos",
+              "amount": [
+                0,
+                0
+              ],
+              "label_amount": [
+                0,
+                0
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                400,
+                400
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                400,
+                400
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            }
+          ],
+          "pending": [
+            {
+              "id": "legumbre",
+              "name": "Legumbres",
+              "reason": "La etiqueta identifica un intervalo para este componente."
+            }
+          ],
+          "display": "600–900 mg",
+          "caption": "100% del peso con datos"
+        }
+      }
+    },
+    {
+      "id": "sin-peso",
+      "label": "Falta el peso comestible",
+      "records": [
+        {
+          "id": "grano",
+          "name": "Granos",
+          "mass_g": [
+            400,
+            400
+          ],
+          "basis_g": 100,
+          "n": {
+            "P": [
+              7,
+              7
+            ],
+            "S": [
+              0,
+              0
+            ]
+          },
+          "quote": "Etiqueta ficticia para demostración"
+        },
+        {
+          "id": "legumbre",
+          "name": "Legumbres",
+          "mass_g": null,
+          "basis_g": 100,
+          "n": {
+            "P": [
+              8,
+              8
+            ],
+            "S": [
+              240,
+              240
+            ]
+          },
+          "quote": "Etiqueta ficticia para demostración"
+        }
+      ],
+      "measures": {
+        "P": {
+          "name": "Proteína",
+          "unit": "g",
+          "axis": "P",
+          "known": [
+            28,
+            28
+          ],
+          "total": [
+            28,
+            null
+          ],
+          "observed": 2,
+          "count": 2,
+          "coverage": null,
+          "complete": false,
+          "empty": false,
+          "contributors": [
+            {
+              "id": "grano",
+              "name": "Granos",
+              "amount": [
+                28,
+                28
+              ],
+              "label_amount": [
+                7,
+                7
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                400,
+                400
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                400,
+                400
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            }
+          ],
+          "pending": [
+            {
+              "id": "legumbre",
+              "name": "Legumbres",
+              "reason": "La fuente identifica el producto sin cuantificar su peso comestible."
+            }
+          ],
+          "display": "≥ 28 g",
+          "caption": "2 productos con datos"
+        },
+        "S": {
+          "name": "Sodio",
+          "unit": "mg",
+          "axis": "S",
+          "known": [
+            0,
+            0
+          ],
+          "total": [
+            0,
+            null
+          ],
+          "observed": 2,
+          "count": 2,
+          "coverage": null,
+          "complete": false,
+          "empty": false,
+          "contributors": [
+            {
+              "id": "grano",
+              "name": "Granos",
+              "amount": [
+                0,
+                0
+              ],
+              "label_amount": [
+                0,
+                0
+              ],
+              "label_basis": 100,
+              "basis_unit": "g",
+              "acquired_quantity": [
+                400,
+                400
+              ],
+              "acquired_unit": "g",
+              "mass_g": [
+                400,
+                400
+              ],
+              "source": "Etiqueta ficticia para demostración"
+            }
+          ],
+          "pending": [
+            {
+              "id": "legumbre",
+              "name": "Legumbres",
+              "reason": "La fuente identifica el producto sin cuantificar su peso comestible."
+            }
+          ],
+          "display": "Ver alimentos",
+          "caption": "2 productos con datos"
+        }
+      }
+    }
+  ]
+}

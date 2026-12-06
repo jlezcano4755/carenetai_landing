@@ -10,3 +10,5 @@
 - [Equipo y contribuciones](https://carenetai.health/investigacion/equipo/)
 - [Continuidad mamaria](https://press.carenetai.health/cdm/)
 - [Super99 · Mi bienestar](https://carenetai.health/investigacion/super99/)
+- [Probar la consulta con datos sintéticos](https://carenetai.health/investigacion/atlas/demo/)
+- [Probar Mi bienestar con datos sintéticos](https://carenetai.health/investigacion/super99/demo/)

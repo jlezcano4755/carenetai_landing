@@ -1,0 +1,538 @@
+{
+  "synthetic": true,
+  "module": "MR-QUERY/1.0",
+  "population": {
+    "v": "CURRENT/0.3",
+    "basis": "MR-MVP/0.1",
+    "policy_version": "CURRENT-POLICY/0.3",
+    "at": "2026-10-07",
+    "n": 20,
+    "states": [
+      {
+        "n": 2,
+        "x": [
+          [
+            14,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            19,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            12,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "q": [],
+        "u": 0
+      },
+      {
+        "n": 3,
+        "x": [
+          [
+            14,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            19,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "q": [],
+        "u": 0
+      },
+      {
+        "n": 4,
+        "x": [
+          [
+            14,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "q": [],
+        "u": 0
+      },
+      {
+        "n": 5,
+        "x": [
+          [
+            19,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "q": [],
+        "u": 0
+      },
+      {
+        "n": 6,
+        "x": [],
+        "q": [],
+        "u": 8
+      }
+    ]
+  },
+  "examples": [
+    {
+      "id": "total",
+      "label": "Hígado · todos los estados",
+      "plan": {
+        "version": "MR-QUERY/1.0",
+        "supported": true,
+        "reason": null,
+        "nodes": [
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                14
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                19
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                8
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "and",
+            "refs": [
+              0,
+              1
+            ],
+            "predicate": null,
+            "mode": null,
+            "value": null
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Hígado · todos los estados",
+            "select": 0,
+            "within": null
+          }
+        ]
+      },
+      "projection": {
+        "supported": true,
+        "query_version": "MR-QUERY/1.0",
+        "mode": "expression",
+        "at": "2026-10-07",
+        "policy_version": "CURRENT-POLICY/0.3",
+        "count": 9,
+        "denominator": 20,
+        "population_total": 20,
+        "percentage": 45,
+        "clinical_validated": false,
+        "nominal": 9,
+        "lower_recent": 9,
+        "supported_upper": 9,
+        "unknown": 11,
+        "upper_total": 20,
+        "conflict": 0,
+        "suspected": 0,
+        "limited": 0,
+        "unqualified_negative": 0,
+        "stale": 0,
+        "flagged": 0,
+        "negative": 0
+      }
+    },
+    {
+      "id": "renal",
+      "label": "Hígado · solo estados con evidencia renal",
+      "plan": {
+        "version": "MR-QUERY/1.0",
+        "supported": true,
+        "reason": null,
+        "nodes": [
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                14
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                19
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                8
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "and",
+            "refs": [
+              0,
+              1
+            ],
+            "predicate": null,
+            "mode": null,
+            "value": null
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Hígado · solo estados con evidencia renal",
+            "select": 0,
+            "within": 1
+          }
+        ]
+      },
+      "projection": {
+        "supported": true,
+        "query_version": "MR-QUERY/1.0",
+        "mode": "expression",
+        "at": "2026-10-07",
+        "policy_version": "CURRENT-POLICY/0.3",
+        "count": 5,
+        "denominator": 10,
+        "population_total": 20,
+        "percentage": 50,
+        "clinical_validated": false,
+        "nominal": 5,
+        "lower_recent": 5,
+        "supported_upper": 5,
+        "unknown": 5,
+        "upper_total": 10,
+        "conflict": 0,
+        "suspected": 0,
+        "limited": 0,
+        "unqualified_negative": 0,
+        "stale": 0,
+        "flagged": 0,
+        "negative": 0
+      }
+    },
+    {
+      "id": "ambos",
+      "label": "Hígado y riñón · todos los estados",
+      "plan": {
+        "version": "MR-QUERY/1.0",
+        "supported": true,
+        "reason": null,
+        "nodes": [
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                14
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                19
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                8
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "and",
+            "refs": [
+              0,
+              1
+            ],
+            "predicate": null,
+            "mode": null,
+            "value": null
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Hígado y riñón · todos los estados",
+            "select": 3,
+            "within": null
+          }
+        ]
+      },
+      "projection": {
+        "supported": true,
+        "query_version": "MR-QUERY/1.0",
+        "mode": "expression",
+        "at": "2026-10-07",
+        "policy_version": "CURRENT-POLICY/0.3",
+        "count": 5,
+        "denominator": 20,
+        "population_total": 20,
+        "percentage": 25,
+        "clinical_validated": false
+      }
+    },
+    {
+      "id": "vacio",
+      "label": "Hígado · referencia sin coincidencias",
+      "plan": {
+        "version": "MR-QUERY/1.0",
+        "supported": true,
+        "reason": null,
+        "nodes": [
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                14
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                19
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "predicate",
+            "refs": [],
+            "predicate": {
+              "a": [
+                8
+              ],
+              "f": [],
+              "k": [],
+              "l": [],
+              "s": [],
+              "d": [],
+              "score_system": null,
+              "score_values": []
+            },
+            "mode": "nominal",
+            "value": null
+          },
+          {
+            "op": "and",
+            "refs": [
+              0,
+              1
+            ],
+            "predicate": null,
+            "mode": null,
+            "value": null
+          }
+        ],
+        "outputs": [
+          {
+            "label": "Hígado · referencia sin coincidencias",
+            "select": 0,
+            "within": 2
+          }
+        ]
+      },
+      "projection": {
+        "supported": true,
+        "query_version": "MR-QUERY/1.0",
+        "mode": "expression",
+        "at": "2026-10-07",
+        "policy_version": "CURRENT-POLICY/0.3",
+        "count": 0,
+        "denominator": 0,
+        "population_total": 20,
+        "percentage": null,
+        "clinical_validated": false,
+        "nominal": 0,
+        "lower_recent": 0,
+        "supported_upper": 0,
+        "unknown": 0,
+        "upper_total": 0,
+        "conflict": 0,
+        "suspected": 0,
+        "limited": 0,
+        "unqualified_negative": 0,
+        "stale": 0,
+        "flagged": 0,
+        "negative": 0
+      }
+    }
+  ]
+}
